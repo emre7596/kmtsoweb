@@ -1,0 +1,18 @@
+Options -Indexes
+
+# Allow common document types
+<FilesMatch "\.(pdf|doc|docx|xls|xlsx|ppt|pptx|txt)$">
+    Order allow,deny
+    Allow from all
+</FilesMatch>
+
+# Block scripts and executables
+<FilesMatch "\.(php|phtml|php3|php4|php5|php6|php7|phps|cgi|pl|asp|aspx|shtml|shtm|fcgi|fpl|jsp|rb|py|exe|dll|com|bat|vbs|vbe|js|jse|wsf|wsh|psc1|ps1|psm1|cmd|scr|cpl|msc|msp|mst|msi|ocx|sys|drv|inf|run|sh|bin|apk|jar|zip|rar|7z|tar|gz|bz2|xz|iso|img|dmg|vmdk|vhd|vdi|ova|ovf)$">
+    Order deny,allow
+    Deny from all
+</FilesMatch>
+
+
+
+
+

@@ -1,0 +1,19 @@
+# Allow image files
+<FilesMatch "\.(jpg|jpeg|png|gif|svg|webp|ico)$">
+    Order allow,deny
+    Allow from all
+</FilesMatch>
+
+# Deny access to PHP files
+<FilesMatch "\.php$">
+    Order deny,allow
+    Deny from all
+</FilesMatch>
+
+# Prevent directory listing
+Options -Indexes
+
+
+
+
+
